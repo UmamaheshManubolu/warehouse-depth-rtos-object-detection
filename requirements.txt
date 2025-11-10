@@ -1,0 +1,4 @@
+opencv-python
+numpy
+matplotlib
+# torch / tensorflow / ultralytics / etc if used

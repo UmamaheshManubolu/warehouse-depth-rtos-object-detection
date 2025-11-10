@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Training outputs
+runs/
+logs/
+*.log
+
+# Datasets (keep only config or tiny samples)
+data/train/
+data/valid/
+data/test/
+
+# Checkpoints / models
+*.pt
+*.pth
+*.onnx
